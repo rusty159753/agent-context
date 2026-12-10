@@ -1,0 +1,16 @@
+# Local-only sensitive context notes (never track in Git)
+*.local.md
+context/people/*.local.md
+people/*.local.md
+
+# Environment secrets and credentials (keep .env.example tracked)
+.env*
+!.env.example
+credentials/
+*.key
+*.pem
+
+# Operating system clutter
+.DS_Store
+Thumbs.db
+desktop.ini
