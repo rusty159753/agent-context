@@ -98,5 +98,5 @@ Read agent-scratchpad.md. For each item under "Unsorted Captures":
 Use this at every major milestone, hold gate, verifier failure, or project closeout:
 
 ```text
-Review our recent work and logs for this milestone. Draft one or more new rows for LESSONSLEARNED.md (LL-NNN) with Date, Project/Milestone, Category, Lesson/Insight, concrete Evidence (exact file paths or metrics), Workflow Change, and Status. If we are closing out the project, also draft the After Action Report (AAR) section using verified facts only. Show me the draft before writing.
+Review our recent work and logs for this milestone. Draft one or more new rows for LESSONSLEARNED-{user}.md (using the owner's actual filename) or project LESSONSLEARNED.md (LL-NNN) with Date, Project/Milestone, Category, Lesson/Insight, concrete Evidence (exact file paths or metrics), Workflow Change, and Status. If we are closing out the project, also draft the After Action Report (AAR) section using verified facts only. Show me the draft before writing.
 ```

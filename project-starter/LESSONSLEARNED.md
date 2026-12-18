@@ -38,7 +38,7 @@ updated: "{{YYYY-MM-DD}}"
 
 ## 4. Closeout After Action Report (AAR) Template
 
-> Guide: Complete this section when the project closes, then promote reusable insights to your context repo `LESSONSLEARNED.md` if needed.
+> Guide: Complete this section when the project closes, then promote reusable insights to your context repo `LESSONSLEARNED-{user}.md` file if needed.
 
 ### 4.1 Executive Summary
 

@@ -37,7 +37,7 @@ Short on time? Copy the top-level files from `context/` (plus `.gitignore` and `
 | `docs/` | Optional [GOST-ARC-v5.2.md](./docs/GOST-ARC-v5.2.md) multi-agent spec and [GITHUB-SYNC.md](./docs/GITHUB-SYNC.md) sync runbook | Multi-agent projects or multi-machine sync |
 | [LICENSE.md](./LICENSE.md) | Creative Commons Attribution 4.0 International (CC BY 4.0) | Before sharing or adapting templates |
 
-Inside `context/`, optional [context/agent-scratchpad.md](./context/agent-scratchpad.md) supports quick daily capture (zero token cost unless invoked), [context/taste.md](./context/taste.md) sets your non-writing quality bar, and [context/LESSONSLEARNED.md](./context/LESSONSLEARNED.md) records cross-project lessons and After Action Reports (AARs).
+Inside `context/`, optional [context/agent-scratchpad.md](./context/agent-scratchpad.md) supports quick daily capture (zero token cost unless invoked), [context/taste.md](./context/taste.md) sets your non-writing quality bar, and [context/LESSONSLEARNED-{user}.md](./context/LESSONSLEARNED-{user}.md) is the template you copy and rename with your name (`LESSONSLEARNED-<your-name>.md`) on first customization to record cross-project lessons and After Action Reports (AARs).
 
 ## Core Rules Before You Begin
 

@@ -17,7 +17,7 @@ Use this prompt to fill in your copied `context/` files in any AI agent or web c
 ## Fast Track vs. Full Setup
 
 - **15-minute fast start:** Tell the agent at Question 1 to fill only `AGENTS.md`, `me.md`, and `STATE.md` today.
-- **Full setup (60 to 120 minutes):** Fill `AGENTS.md`, `me.md`, `company.md`, `HARDWARE.md`, `SOFTWARE.md`, `taste.md`, and `PROJECTS.md`, plus initialize `STATE.md`, `DECISIONSLOG.md`, `WORKHISTORYLOG.md`, `LESSONSLEARNED.md`, and optional `agent-scratchpad.md`.
+- **Full setup (60 to 120 minutes):** Fill `AGENTS.md`, `me.md`, `company.md`, `HARDWARE.md`, `SOFTWARE.md`, `taste.md`, and `PROJECTS.md`, plus initialize `STATE.md`, `DECISIONSLOG.md`, `WORKHISTORYLOG.md`, `LESSONSLEARNED-{user}.md` (renamed to `LESSONSLEARNED-<your-name>.md`), and optional `agent-scratchpad.md`.
 - **Voice style (`voice.md`) stays separate:** Do not fill `voice.md` here. Capture it later in Session 2 with [VOICE-INTERVIEW-PROMPT.md](./VOICE-INTERVIEW-PROMPT.md).
 
 ## Before You Paste
@@ -43,7 +43,7 @@ Help me customize my AI context folder. Follow these rules strictly:
 4. Order of topics:
    - Fast start: AGENTS.md ({{Owner}} and optional skills pointer), me.md (role, top priorities, handoffs, "Ask first / Decide yourself", constraints), and STATE.md (next single action = next file to fill).
    - Full setup continues with: company.md (one organization per repository; never mix two businesses in one repo; collect approved claims, sources, and dates), HARDWARE.md, SOFTWARE.md, taste.md (keep Section 2 baseline intact; add my own examples under Section 3 only), and PROJECTS.md (registry pointer only).
-   - Initialize logs at the end: update STATE.md (7 fields). In Full setup only, also append a dated entry to WORKHISTORYLOG.md, add rows to DECISIONSLOG.md only for real decisions I actually made (never invent options), and leave voice.md as status: draft.
+   - Initialize logs at the end: update STATE.md (7 fields). Create/rename LESSONSLEARNED-{user}.md to LESSONSLEARNED-<my-name>.md (lowercase slug or first name, no spaces) and update AGENTS.md references to match. In Full setup only, also append a dated entry to WORKHISTORYLOG.md, add rows to DECISIONSLOG.md only for real decisions I actually made (never invent options), and leave voice.md as status: draft.
 
 5. Facts only and placeholder hygiene:
    - Treat any {{...}} text as unknown, never as a fact.

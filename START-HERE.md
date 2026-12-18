@@ -30,7 +30,7 @@ Copy [.gitignore](./.gitignore), [.gitattributes](./.gitattributes), and **all t
 - **15-Minute Fast Start (Fill Only 3 Files Day 1):**
   - Fill only `AGENTS.md`, `me.md`, and `STATE.md` (leave `CLAUDE.md` untouched for Claude Code, and leave the other copied templates unedited as drafts so zero sibling links break).
 - **Full Day 1 Context (Fill Now or This Week):**
-  - Fill `company.md`, `HARDWARE.md`, `SOFTWARE.md`, `taste.md`, and `PROJECTS.md`, plus initialize `DECISIONSLOG.md`, `WORKHISTORYLOG.md`, `LESSONSLEARNED.md`, and optional `agent-scratchpad.md` (zero token cost unless invoked).
+  - Fill `company.md`, `HARDWARE.md`, `SOFTWARE.md`, `taste.md`, and `PROJECTS.md`, plus initialize `DECISIONSLOG.md`, `WORKHISTORYLOG.md`, `LESSONSLEARNED-{user}.md` (renamed to `LESSONSLEARNED-<your-name>.md`), and optional `agent-scratchpad.md` (zero token cost unless invoked).
 - **Session 2 (Capture Later):**
   - `voice.md` stays `status: draft` until you run [setup/VOICE-INTERVIEW-PROMPT.md](./setup/VOICE-INTERVIEW-PROMPT.md).
 - **Leave in `agent-context/` Until Needed:**

@@ -34,7 +34,7 @@ updated: 2026-12-09
 | [./STATE.md](./STATE.md) | 7-field live resume snapshot (read on resume; overwrite on session end) |
 | [./DECISIONSLOG.md](./DECISIONSLOG.md) | Append-only 6-column log of settled choices |
 | [./WORKHISTORYLOG.md](./WORKHISTORYLOG.md) | Append-only log of completed and verified work |
-| [./LESSONSLEARNED.md](./LESSONSLEARNED.md) | Cross-project lessons ledger and After Action Report (AAR) archive |
+| [./LESSONSLEARNED-{user}.md](./LESSONSLEARNED-{user}.md) | Cross-project lessons ledger and After Action Report (AAR) archive (rename `{user}` to owner's name on first setup) |
 | [./PROJECTS.md](./PROJECTS.md) | Single-registry pointer and cross-machine project paths |
 | `people/` (lazy activation) | Create from starter `context/people/README.md` only when a person joins |
 | `project-starter/AGENTS.md` (in starter repo) | 8-file starter kit for launching new standalone projects |
@@ -50,6 +50,6 @@ updated: 2026-12-09
 
 1. **Facts only (`{{...}}` = unknown):** State only verified facts from the user or files. Treat any `{{...}}` text as unknown, never as a fact; write `TODO({{Owner}}): <needed>` if missing. Ignore `> Guide:` lines.
 2. **File Citation Rule:** Always cite exact relative file paths and section headings when reporting rules, findings, or edits. Do not scan the whole repository for files already listed in the File Map.
-3. **Stray-file prevention:** Never create duplicate status, log, or scratch files at root. Route daily notes to `./agent-scratchpad.md`, resume state to `./STATE.md`, choices to `./DECISIONSLOG.md`, work to `./WORKHISTORYLOG.md`, and lessons to `./LESSONSLEARNED.md`.
+3. **Stray-file prevention:** Never create duplicate status, log, or scratch files at root. Route daily notes to `./agent-scratchpad.md`, resume state to `./STATE.md`, choices to `./DECISIONSLOG.md`, work to `./WORKHISTORYLOG.md`, and lessons to `./LESSONSLEARNED-{user}.md` (using the owner's actual name after setup).
 4. **Boundaries and conflicts:** Follow "Ask first / Decide yourself" in [./me.md](./me.md). If two files conflict, stop and ask. Keep one organization per repository. Never store secrets or credentials.
 5. **Style and web fallback:** Use active voice, Oxford commas, Simplified Technical English (ASD-STE100 ~80%), and zero em dashes (`U+2014`). In web chat apps without disk access, output complete copy-paste Markdown blocks instead of shell or Git commands.

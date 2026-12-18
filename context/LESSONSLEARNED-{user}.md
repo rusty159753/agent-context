@@ -12,6 +12,8 @@ updated: 2026-12-09
 
 # Lessons Learned and After Action Report (AAR) Archive
 
+> Guide: On first customization, copy or rename this template to `LESSONSLEARNED-<your-name>.md` (replacing `{user}` with your name) and update the link in `AGENTS.md`. Keep the original template clean if republishing.
+
 Append-only ledger for capturing process, architecture, tooling, and verification insights across projects and milestones, so improvements carry forward and closeout After Action Reports (AARs) rely on evidence rather than memory.
 
 ## 1. Operating Protocol (When and How to Update)
