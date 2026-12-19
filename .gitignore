@@ -10,6 +10,9 @@ credentials/
 *.key
 *.pem
 
+# Installed third-party skill repositories (avoid nested .git repos)
+repos/
+
 # Operating system clutter
 .DS_Store
 Thumbs.db

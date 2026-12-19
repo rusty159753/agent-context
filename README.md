@@ -8,7 +8,7 @@ tags:
   - onboarding
   - agent-context
   - starter-kit
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # Agent Context Starter Kit
@@ -33,8 +33,8 @@ Short on time? Copy the top-level files from `context/` (plus `.gitignore` and `
 | [START-HERE.md](./START-HERE.md) | Step-by-step setup for web chat apps, local tools, and hybrid workflows | Day 1 onboarding |
 | `context/` | Core personal and organizational templates (`AGENTS.md`, `me.md`, `company.md`, logs, `people/`) | Copy once into your private folder |
 | `setup/` | Copy-paste prompts ([SETUP-INTERVIEW-PROMPT.md](./setup/SETUP-INTERVIEW-PROMPT.md), [VOICE-INTERVIEW-PROMPT.md](./setup/VOICE-INTERVIEW-PROMPT.md), [CHAT-APPS.md](./setup/CHAT-APPS.md), [PROMPTS.md](./setup/PROMPTS.md)) | Setup and weekly routines |
-| `project-starter/` | Self-contained 8-file kit starting at [project-starter/AGENTS.md](./project-starter/AGENTS.md) | Copy into each new project |
-| `docs/` | Optional [GOST-ARC-v5.2.md](./docs/GOST-ARC-v5.2.md) multi-agent spec and [GITHUB-SYNC.md](./docs/GITHUB-SYNC.md) sync runbook | Multi-agent projects or multi-machine sync |
+| `project-starter/` | Self-contained project kit starting at [project-starter/AGENTS.md](./project-starter/AGENTS.md) (`GOST_PLAN.md`, `CLOSEOUT-CHECKLIST.md`, optional `icm-starter/`) | Copy into each new project |
+| `docs/` | Suggested [GOST-ARC-v6.0.0.md](./docs/GOST-ARC-v6.0.0.md) framework (plus `docs/gost-arc/` modules) for complex builds and [GITHUB-SYNC.md](./docs/GITHUB-SYNC.md) sync runbook | Complex builds or multi-machine sync |
 | [LICENSE.md](./LICENSE.md) | Creative Commons Attribution 4.0 International (CC BY 4.0) | Before sharing or adapting templates |
 
 Inside `context/`, optional [context/agent-scratchpad.md](./context/agent-scratchpad.md) supports quick daily capture (zero token cost unless invoked), [context/taste.md](./context/taste.md) sets your non-writing quality bar, and [context/LESSONSLEARNED-{user}.md](./context/LESSONSLEARNED-{user}.md) is the template you copy and rename with your name (`LESSONSLEARNED-<your-name>.md`) on first customization to record cross-project lessons and After Action Reports (AARs).
@@ -43,7 +43,7 @@ Inside `context/`, optional [context/agent-scratchpad.md](./context/agent-scratc
 
 - **Folder naming rule:** Name your customized private folder to identify who or what it serves using `agent-context-{company, organization, project, agent name, personal}` (for example: `agent-context-personal`, `agent-context-acme`, or `agent-context-hermes`). Pick this name up front (or rename it right after setup).
 - **One repository per organization:** Keep one [context/company.md](./context/company.md) per repository and maintain one separate repository per organization. Never mix facts, pricing, or client rules from two businesses inside one repo.
-- **Secrets stay out:** Never store passwords, Application Programming Interface (API) keys, tokens, or account numbers in Markdown files. Keep [.gitignore](./.gitignore) and [.gitattributes](./.gitattributes) in place.
+- **Secrets and skill clones stay out:** Never store passwords, Application Programming Interface (API) keys, tokens, or account numbers in Markdown files. Keep [.gitignore](./.gitignore) and [.gitattributes](./.gitattributes) in place (including `repos/` if you install third-party skills under `agent-context-{user}\repos`).
 
 ## Supported Tools
 

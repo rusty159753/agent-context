@@ -40,7 +40,11 @@ updated: "{{YYYY-MM-DD}}"
 | Decisions log | [./DECISIONSLOG.md](./DECISIONSLOG.md) | Append-only record of real project decisions |
 | Work history | [./WORKHISTORYLOG.md](./WORKHISTORYLOG.md) | Append-only record of verified work |
 | Lessons and AAR | [./LESSONSLEARNED.md](./LESSONSLEARNED.md) | Milestone lessons ledger and closeout AAR |
-| GOST plan (optional) | [./GOST_STATE.md](./GOST_STATE.md) | Optional Goal/Objectives/Scope; delete file and row if unused |
+| GOST plan (suggested for complex builds) | [./GOST_PLAN.md](./GOST_PLAN.md) | Goal, Traceability Table, and Verification Plan; delete if unused |
+| Closeout checklist | [./CLOSEOUT-CHECKLIST.md](./CLOSEOUT-CHECKLIST.md) | 7-step Build Closeout checklist |
+| ICM templates (optional) | [./icm-starter/CONTEXT.md](./icm-starter/CONTEXT.md) | Copy to `_build/` only when using ICM; delete folder if unused |
+| Working files folder | `_build/` | Drafts, notes, scratch, and ICM `stages/` (never mix with `project/`) |
+| Final deliverable folder | `project/` | Final verified deliverables only |
 | People roster (optional) | [./PEOPLE.md](./PEOPLE.md) | Optional roster; delete file and row if solo |
 
 ## Rules
@@ -52,11 +56,11 @@ updated: "{{YYYY-MM-DD}}"
 5. **No secrets:** Never store or read passwords, tokens, or private keys.
 6. **Decisions:** Add real choices to [./DECISIONSLOG.md](./DECISIONSLOG.md); never edit old rows.
 7. **Lessons:** Record milestone gates and friction in [./LESSONSLEARNED.md](./LESSONSLEARNED.md).
-8. **GOST-ARC (optional):** If used, follow `docs/GOST-ARC-v5.2.md` in your starter repo.
+8. **GOST-ARC (suggested for complex builds):** If used, follow `docs/GOST-ARC-v6.0.0.md` and `docs/gost-arc/` in your starter repo. Write the Verification Plan in [./GOST_PLAN.md](./GOST_PLAN.md) before assigning tasks. Keep working files in `_build/` and final deliverables in `project/`.
 9. **Session close:** Update [./STATE.md](./STATE.md) and append to [./WORKHISTORYLOG.md](./WORKHISTORYLOG.md).
 
 ## Commands (Delete If Unused)
 
 | Task | Command |
 |---|---|
-| `{{Build or test task}}` | `{{command}}` |
+| `{{Build, check, or verification task}}` | `{{command}}` |

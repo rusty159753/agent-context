@@ -7,7 +7,7 @@ tags:
   - agents
   - entry-point
   - context
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # Agent Rules (`AGENTS.md`)
@@ -37,14 +37,15 @@ updated: 2026-12-09
 | [./LESSONSLEARNED-{user}.md](./LESSONSLEARNED-{user}.md) | Cross-project lessons ledger and After Action Report (AAR) archive (rename `{user}` to owner's name on first setup) |
 | [./PROJECTS.md](./PROJECTS.md) | Single-registry pointer and cross-machine project paths |
 | `people/` (lazy activation) | Create from starter `context/people/README.md` only when a person joins |
-| `project-starter/AGENTS.md` (in starter repo) | 8-file starter kit for launching new standalone projects |
-| `docs/GOST-ARC-v5.2.md` (in starter repo) | Optional multi-agent governance specification |
+| `project-starter/AGENTS.md` (in starter repo) | Project starter kit (`GOST_PLAN.md`, `CLOSEOUT-CHECKLIST.md`, optional `icm-starter/`) |
+| `docs/GOST-ARC-v6.0.0.md` (in starter repo) | Suggested framework for complex builds (with on-demand modules in `docs/gost-arc/`) |
 | `docs/GITHUB-SYNC.md` (in starter repo) | Optional 3-machine Git sync runbook and cloud-sync lock warning |
 
 ## 3. Skills Pointer (Optional)
 
 - **Skills repository / catalog:** {{Path to skills repo and catalog (for example `.okf/index.md`), or "None"}}
-- **Rule:** Check the catalog before assuming a skill exists, load `SKILL.md` only on demand, and edit skills only in their source repository.
+- **Local skill clones (optional):** If an agent installs a required skill and no location is given, suggest `agent-context-{user}\repos\<skill-name>` (keep `repos/` in `.gitignore`).
+- **Rule:** Ask before installing any skill, check the catalog before assuming a skill exists, load `SKILL.md` only on demand, and edit skills only in their source repository.
 
 ## 4. Core Rules
 

@@ -8,7 +8,7 @@ tags:
   - onboarding
   - track-a
   - track-b
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # Start Here
@@ -81,4 +81,4 @@ Use Track B for **Google Antigravity**, **Cursor**, **Claude Code**, **OpenAI Co
 1. Run the fresh-session **"Verify your setup"** check in [README.md](./README.md).
 2. Capture your real writing style later in a separate 20-minute session using [setup/VOICE-INTERVIEW-PROMPT.md](./setup/VOICE-INTERVIEW-PROMPT.md).
 3. Use [setup/PROMPTS.md](./setup/PROMPTS.md) for daily briefs, session handoffs, weekly scratchpad cleanup, and milestone After Action Reports.
-4. Adopt [docs/GOST-ARC-v5.2.md](./docs/GOST-ARC-v5.2.md) later only if you run complex multi-agent builds.
+4. Adopt [docs/GOST-ARC-v6.0.0.md](./docs/GOST-ARC-v6.0.0.md) (and its on-demand `docs/gost-arc/` modules) when you run complex builds.

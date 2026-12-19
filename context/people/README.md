@@ -9,7 +9,7 @@ tags:
   - raci
   - privacy
   - yagni
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # People Framework for Projects
@@ -40,7 +40,7 @@ Follow these four lifecycle rules:
 
 Keep project work type and people exposure separate:
 
-- **GOST-ARC Project Category** describes the work type: `Software Build` or `Research, Strategy, Content, or Operations`.
+- **GOST-ARC Project Category** describes the work type: `Research and Analysis`, `Content and Documentation`, `Operations and Business Systems`, `Physical or Product Design`, `Creative Projects`, or `Software Builds`.
 - **People Category** (1 through 4 below) describes collaboration and external exposure.
 
 | People Category | Description | Required People Records | Skip Rule |

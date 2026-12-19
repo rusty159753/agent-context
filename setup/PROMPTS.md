@@ -8,7 +8,7 @@ tags:
   - routines
   - scratchpad
   - lessons-learned
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # Everyday Prompts and Session Routines
@@ -56,7 +56,7 @@ Cite exact relative file paths and sections, and propose fixes. Change nothing u
 ## Everyday Prompt 5: Start a New Project
 
 ```text
-I am starting a new project: {{One-line description}}. Copy AGENTS.md, CLAUDE.md, STATE.md, DECISIONSLOG.md, WORKHISTORYLOG.md, and LESSONSLEARNED.md from {{path to project-starter}} into {{project folder}}. Copy GOST_STATE.md only if I say this project uses GOST-ARC. Leave PEOPLE.md out until someone else joins. If GOST_STATE.md or PEOPLE.md is omitted, remove those unused rows from the new project's AGENTS.md File Map. Link my context folder {{path to context folder}} inside the project's AGENTS.md, add the project to the external registry listed in PROJECTS.md (keep PROJECTS.md pointer-only if set to None), and interview me (one question at a time, max 10 questions) to fill AGENTS.md and STATE.md.
+I am starting a new project: {{One-line description}}. Copy AGENTS.md, CLAUDE.md, STATE.md, DECISIONSLOG.md, WORKHISTORYLOG.md, LESSONSLEARNED.md, and CLOSEOUT-CHECKLIST.md from {{path to project-starter}} into {{project folder}}, and create _build/ (working files) and project/ (final deliverables). Copy GOST_PLAN.md if this is a complex build using GOST-ARC v6.0.0 (and copy icm-starter/ only if we select the ICM build model). Leave PEOPLE.md out until someone else joins. Remove unused rows from the new project's AGENTS.md File Map. Link my context folder {{path to context folder}} inside the project's AGENTS.md, add the project to the external registry listed in PROJECTS.md (keep PROJECTS.md pointer-only if set to None), run the discovery interview before drafting Goal G-1, and draft the Verification Plan in GOST_PLAN.md before assigning any task.
 ```
 
 ## Everyday Prompt 6: Log a Settled Decision
